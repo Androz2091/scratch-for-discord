@@ -19,7 +19,7 @@
     "localforage": "^1.10.0",
     "sweetalert2": "^11.26.25",
     "vue": "^3.5.44",
-    "vue-i18n": "^11.4.16"
+    "vue-i18n": "^11.4.26"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
